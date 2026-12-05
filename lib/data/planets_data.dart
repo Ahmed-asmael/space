@@ -1,0 +1,118 @@
+import '../models/planet_model.dart';
+
+class PlanetsData {
+  static const List<Planet> planets = [
+    Planet(
+      name: 'Mercury',
+      title: 'Mercury: The Closest Planet',
+      image: 'assets/images/mercury.png',
+      about:
+      'Mercury is the smallest planet in our solar system and the closest to the Sun. Its surface is covered with craters and experiences extreme temperature swings.',
+      distanceFromSun: '57,909,227',
+      lengthOfDay: '1,407.60',
+      orbitalPeriod: '0.24',
+      radius: '2,439.70',
+      mass: '3.301 × 10²³',
+      gravity: '3.70',
+      surfaceArea: '7.48 × 10⁷',
+    ),
+    Planet(
+      name: 'Venus',
+      title: "Venus: Earth's Twin",
+      image: 'assets/images/venus.png',
+      about:
+      'Venus is the second planet from the Sun and the hottest planet in our solar system due to its thick, toxic atmosphere that traps heat.',
+      distanceFromSun: '108,209,475',
+      lengthOfDay: '5,832.20',
+      orbitalPeriod: '0.62',
+      radius: '6,051.80',
+      mass: '4.867 × 10²⁴',
+      gravity: '8.87',
+      surfaceArea: '4.60 × 10⁸',
+    ),
+    Planet(
+      name: 'Earth',
+      title: 'Earth: Our Blue Marble',
+      image: 'assets/images/earth.png',
+      about:
+      "Earth is the only known planet in the universe that supports life. Its unique combination of factors, including liquid water, a breathable atmosphere, and a suitable distance from the Sun, has created the ideal conditions for the development of complex organisms. Earth's magnetic field protects it from harmful solar radiation, and its atmosphere helps to regulate temperature and weather patterns.",
+      distanceFromSun: '149,598,026',
+      lengthOfDay: '23.93',
+      orbitalPeriod: '1',
+      radius: '6,371',
+      mass: '5.972 × 10²⁴',
+      gravity: '9.81',
+      surfaceArea: '5.10 × 10⁸',
+    ),
+    Planet(
+      name: 'Mars',
+      title: 'Mars: The Red Planet',
+      image: 'assets/images/mars.png',
+      about:
+      'Mars is a dusty, cold, desert world with a very thin atmosphere. It is home to the largest volcano and deepest canyon in the solar system.',
+      distanceFromSun: '227,943,824',
+      lengthOfDay: '24.62',
+      orbitalPeriod: '1.88',
+      radius: '3,389.50',
+      mass: '6.39 × 10²³',
+      gravity: '3.71',
+      surfaceArea: '1.45 × 10⁸',
+    ),
+    Planet(
+      name: 'Jupiter',
+      title: 'Jupiter: The Gas Giant',
+      image: 'assets/images/jupiter.png',
+      about:
+      'Jupiter is the largest planet in our solar system. Its swirling clouds and the Great Red Spot—a giant storm larger than Earth—make it unmistakable.',
+      distanceFromSun: '778,340,821',
+      lengthOfDay: '9.92',
+      orbitalPeriod: '11.86',
+      radius: '69,911',
+      mass: '1.898 × 10²⁷',
+      gravity: '24.79',
+      surfaceArea: '6.14 × 10¹⁰',
+    ),
+    Planet(
+      name: 'Saturn',
+      title: 'Saturn: The Ringed Planet',
+      image: 'assets/images/saturn.png',
+      about:
+      'Adorned with a dazzling system of icy rings, Saturn is unique among the planets. It is a gas giant composed mostly of hydrogen and helium.',
+      distanceFromSun: '1,426,666,422',
+      lengthOfDay: '10.66',
+      orbitalPeriod: '29.45',
+      radius: '58,232',
+      mass: '5.683 × 10²⁶',
+      gravity: '10.44',
+      surfaceArea: '4.27 × 10¹⁰',
+    ),
+    Planet(
+      name: 'Uranus',
+      title: 'Uranus: The Ice Giant',
+      image: 'assets/images/uranus.png',
+      about:
+      'Uranus rotates at a nearly 90-degree angle from the plane of its orbit, making it appear to spin on its side. Methane gives it its blue-green color.',
+      distanceFromSun: '2,870,658,186',
+      lengthOfDay: '17.24',
+      orbitalPeriod: '84.01',
+      radius: '25,362',
+      mass: '8.681 × 10²⁵',
+      gravity: '8.69',
+      surfaceArea: '8.1 × 10⁹',
+    ),
+    Planet(
+      name: 'Neptune',
+      title: 'Neptune: The Windy World',
+      image: 'assets/images/neptune.png',
+      about:
+      'Dark, cold, and whipped by supersonic winds, ice giant Neptune is the eighth and most distant planet in our solar system.',
+      distanceFromSun: '4,498,396,441',
+      lengthOfDay: '16.11',
+      orbitalPeriod: '164.79',
+      radius: '24,622',
+      mass: '1.024 × 10²⁶',
+      gravity: '11.15',
+      surfaceArea: '7.62 × 10⁹',
+    ),
+  ];
+}
